@@ -8,3 +8,9 @@ The TOEFL study page combines the original curated list with the English Core 30
 - The source list contains 2,801 NGSL headwords, 51 supplementary general words, and 148 NAWL additions. Its English Core 3000 presentation adds Chinese meanings, parts of speech, IPA, collocations, examples, and approximate CEFR bands.
 
 The original 254-word curated TOEFL-focused list in this workspace is retained. The merged set is a general and academic English study resource, not an ETS-published TOEFL word list. ETS Japan describes its official book *公式TOEFL®英単語* as containing about 2,000 headwords and 1,800 derivatives: https://www.toefl-ibt.jp/release/20240903/ . The book's entries are not reproduced here.
+
+## IPA pronunciation additions
+
+- The 93 previously blank US-English pronunciations are supplemented from open-dict-data/ipa-dict `data/en_US.txt` (General American; based on modified CMUdict-IPA). The dataset is MIT-licensed; its notice is included in `IPA-DICT-LICENSE.txt`.
+- Source: https://github.com/open-dict-data/ipa-dict/blob/master/data/en_US.txt
+- License: https://github.com/open-dict-data/ipa-dict/blob/master/LICENSE

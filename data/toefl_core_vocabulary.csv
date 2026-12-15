@@ -1,42 +1,42 @@
 word,pos,zh_meaning,en_meaning,example,tags,collocation,ipa,cefr,rank,source
 abandon,verb,放弃；遗弃,to leave or give up completely,The settlers had to abandon the village after the flood.,academic/general/curated/NGSL,abandon ship;abandon hope;abandon a plan,/əˈbændən/,B1,1963,NGSL
 abstract,adj/n,抽象的；摘要,not concrete; a short summary,The article begins with an abstract of the main argument.,academic/research/curated/NGSL,abstract idea;abstract art;in the abstract,/ˈæbstrækt/,B2,2718,NGSL
-accumulate,verb,积累；聚集,to gather over time,Dust can accumulate quickly in a dry climate.,science/general/curated,,,,,
+accumulate,verb,积累；聚集,to gather over time,Dust can accumulate quickly in a dry climate.,science/general/curated,,/əkˈjumjəˌɫeɪt/,,,
 accurate,adj,准确的；精确的,correct and exact,Accurate measurements are essential in chemistry.,academic/research/curated/NGSL,accurate information;highly accurate;accurate description,/ˈækjərət/,B1,2281,NGSL
 adapt,verb,适应；改编,to adjust to new conditions,Animals adapt to changes in their environment.,biology/general/curated/NGSL,adapt to;adapt a novel;quickly adapt,/əˈdæpt/,B1,2370,NGSL
 adequate,adj,足够的；适当的,enough for a purpose,The evidence was adequate to support the conclusion.,academic/general/curated/NGSL,adequate supply;adequate preparation;not adequate,/ˈædɪkwət/,B1,2356,NGSL
-adjacent,adj,相邻的；毗连的,next to or near something,The laboratory is adjacent to the lecture hall.,space/general/curated,,,,,
+adjacent,adj,相邻的；毗连的,next to or near something,The laboratory is adjacent to the lecture hall.,space/general/curated,,/əˈdʒeɪsənt/,,,
 advocate,verb/n,提倡；拥护者,to support publicly; a supporter,Many scientists advocate reducing carbon emissions.,society/environment/curated/NGSL,advocate for;public advocate;strongly advocate,/ˈædvəkeɪt/; /ˈædvəkət/,B1,2314,NGSL
 affect,verb,影响,to influence or change,Temperature can affect the rate of a reaction.,science/general/curated/NGSL,affect health;deeply affected;negatively affect,/əˈfekt/,A2,639,NGSL
-aggregate,n/verb,总计；聚集,a whole formed from parts; to collect,The report presents aggregate data from several surveys.,academic/statistics/curated,,,,,
-allocate,verb,分配；拨给,to distribute for a specific purpose,The university allocated funds for new equipment.,society/education/curated,,,,,
+aggregate,n/verb,总计；聚集,a whole formed from parts; to collect,The report presents aggregate data from several surveys.,academic/statistics/curated,,"/ˈæɡɹəɡət/, /ˈæɡɹəɡeɪt/",,,
+allocate,verb,分配；拨给,to distribute for a specific purpose,The university allocated funds for new equipment.,society/education/curated,,/ˈæɫəˌkeɪt/,,,
 alter,verb,改变；修改,to change,Small changes in diet can alter energy levels.,general/biology/curated/NGSL,alter plans;alter slightly;alter the design,/ˈɔːltə(r)/,B1,2100,NGSL
-ambiguous,adj,模棱两可的；含糊的,having more than one possible meaning,The instructions were ambiguous and confused the students.,academic/general/curated,,,,,
-analogous,adj,类似的；可比拟的,similar in some way,The structure is analogous to that of a modern bridge.,academic/general/curated,,,,,
+ambiguous,adj,模棱两可的；含糊的,having more than one possible meaning,The instructions were ambiguous and confused the students.,academic/general/curated,,/æmˈbɪɡjuəs/,,,
+analogous,adj,类似的；可比拟的,similar in some way,The structure is analogous to that of a modern bridge.,academic/general/curated,,/əˈnæɫəɡəs/,,,
 analyze,verb,分析,to examine in detail,Researchers analyze soil samples to identify pollutants.,academic/research/curated/NGSL,analyze data;analyze carefully;analyze the results,/ˈænəlaɪz/,B1,1639,NGSL
 annual,adj,每年的；年度的,happening once a year,The museum publishes an annual report.,time/academic/curated/NGSL,annual meeting;annual report;annual fee,/ˈænjuəl/,A2,1175,NGSL
 anticipate,verb,预期；期待,to expect or prepare for,Engineers anticipated a rise in demand for electricity.,general/technology/curated/NGSL,anticipate a problem;widely anticipate;anticipate that,/ænˈtɪsɪpeɪt/,B1,2333,NGSL
 apparent,adj,明显的；表面的,clear or seeming to be true,The cause of the decline was not immediately apparent.,academic/general/curated/NGSL,become apparent;apparent reason;it is apparent that,/əˈpærənt/,B1,2149,NGSL
-appendix,n,附录；阑尾,extra material at the end of a text,The raw data are listed in the appendix.,academic/research/curated,,,,,
-applicable,adj,适用的；可应用的,relevant or useful in a situation,The method is applicable to many fields.,academic/general/curated,,,,,
-arbitrary,adj,任意的；武断的,based on choice rather than reason,The boundary between the regions seemed arbitrary.,academic/general/curated,,,,,
-archaeology,n,考古学,the study of ancient human life through remains,Archaeology reveals how early cities developed.,history/social_science/curated,,,,,
-assert,verb,断言；坚持,to state firmly,The author asserts that trade changed local culture.,academic/writing/curated,,,,,
+appendix,n,附录；阑尾,extra material at the end of a text,The raw data are listed in the appendix.,academic/research/curated,,/əˈpɛndɪks/,,,
+applicable,adj,适用的；可应用的,relevant or useful in a situation,The method is applicable to many fields.,academic/general/curated,,/ˈæpɫəkəbəɫ/,,,
+arbitrary,adj,任意的；武断的,based on choice rather than reason,The boundary between the regions seemed arbitrary.,academic/general/curated,,"/ˈɑɹbəˌtɹɛɹi/, /ˈɑɹbɪˌtɹɛɹi/",,,
+archaeology,n,考古学,the study of ancient human life through remains,Archaeology reveals how early cities developed.,history/social_science/curated,,/ˌɑɹkiˈɑɫədʒi/,,,
+assert,verb,断言；坚持,to state firmly,The author asserts that trade changed local culture.,academic/writing/curated,,/əˈsɝt/,,,
 assess,verb,评估；评价,to judge or estimate,Teachers assess progress through exams and projects.,academic/education/curated/NGSL,assess risk;assess progress;assess the damage,/əˈses/,A2,1497,NGSL
 assume,verb,假设；承担,to suppose; to take responsibility,Scientists assume the sample is representative.,academic/research/curated/NGSL,assume that;assume responsibility;safe to assume,/əˈsjuːm/,A2,869,NGSL
 atmosphere,n,大气；氛围,the layer of gases around Earth; mood,The atmosphere contains nitrogen and oxygen.,earth_science/curated/NGSL,friendly atmosphere;work atmosphere;Earth’s atmosphere,/ˈætməsfɪə(r)/,B1,1577,NGSL
 attribute,verb/n,把...归因于；属性,to regard as caused by; a quality,The professor attributed the error to poor calibration.,academic/research/curated/NGSL,attribute to;positive attribute;attribute success to,/əˈtrɪbjuːt/; /ˈætrɪbjuːt/,B1,2298,NGSL
-beneficial,adj,有益的；有利的,having a good effect,Regular exercise is beneficial to health.,health/general/curated,,,,,
-biodiversity,n,生物多样性,the variety of living things in an area,Rain forests contain high biodiversity.,biology/environment/curated,,,,,
+beneficial,adj,有益的；有利的,having a good effect,Regular exercise is beneficial to health.,health/general/curated,,/ˌbɛnəˈfɪʃəɫ/,,,
+biodiversity,n,生物多样性,the variety of living things in an area,Rain forests contain high biodiversity.,biology/environment/curated,,/ˌbaɪoʊdaɪˈvɝsəti/,,,
 capacity,n,容量；能力,the amount something can hold or do,The reservoir reached full capacity after heavy rain.,science/general/curated/NGSL,full capacity;seating capacity;capacity to,/kəˈpæsəti/,A2,1470,NGSL
 category,n,类别；种类,a group of similar things,Each specimen was placed in a separate category.,academic/research/curated/NGSL,in this category;age category;category of,/ˈkætəɡəri/,A2,1190,NGSL
-cease,verb,停止,to stop,The volcano ceased erupting after several days.,earth_science/curated,,,,,
-coherent,adj,连贯的；一致的,logical and well organized,A coherent essay has clear transitions between ideas.,academic/writing/curated,,,,,
-coincide,verb,同时发生；一致,to happen at the same time; to match,The festival coincides with the harvest season.,time/culture/curated,,,,,
+cease,verb,停止,to stop,The volcano ceased erupting after several days.,earth_science/curated,,/ˈsis/,,,
+coherent,adj,连贯的；一致的,logical and well organized,A coherent essay has clear transitions between ideas.,academic/writing/curated,,/koʊˈhɪɹənt/,,,
+coincide,verb,同时发生；一致,to happen at the same time; to match,The festival coincides with the harvest season.,time/culture/curated,,/ˌkoʊɪnˈsaɪd/,,,
 collapse,verb/n,倒塌；崩溃,to fall down or fail suddenly,The bridge collapsed after years of neglect.,engineering/general/curated/NGSL,building collapse;economy collapse;collapse under pressure,/kəˈlæps/,B1,1877,NGSL
-compatible,adj,兼容的；相容的,able to exist or work together,The new software is compatible with older systems.,technology/curated,,,,,
-compensate,verb,补偿；弥补,to make up for a loss or disadvantage,Plants may grow larger leaves to compensate for low light.,biology/general/curated,,,,,
-compile,verb,汇编；收集,to collect information into one place,The team compiled statistics from several experiments.,academic/research/curated,,,,,
+compatible,adj,兼容的；相容的,able to exist or work together,The new software is compatible with older systems.,technology/curated,,/kəmˈpætəbəɫ/,,,
+compensate,verb,补偿；弥补,to make up for a loss or disadvantage,Plants may grow larger leaves to compensate for low light.,biology/general/curated,,/ˈkɑmpənˌseɪt/,,,
+compile,verb,汇编；收集,to collect information into one place,The team compiled statistics from several experiments.,academic/research/curated,,/kəmˈpaɪɫ/,,,
 complex,adj/n,复杂的；综合体,with many connected parts,The nervous system is extremely complex.,science/general/curated/NGSL,complex problem;sports complex;complex system,/ˈkɒmpleks/,A2,1045,NGSL
 component,n,组成部分；部件,one part of a larger whole,Water is a key component of living cells.,science/general/curated/NGSL,key component;component of;electronic component,/kəmˈpəʊnənt/,A2,1485,NGSL
 comprehensive,adj,全面的；综合的,including nearly everything,The book gives a comprehensive overview of climate change.,academic/general/curated/NGSL,comprehensive study;comprehensive school;comprehensive list,/ˌkɒmprɪˈhensɪv/,B1,2382,NGSL
@@ -44,7 +44,7 @@ concentrate,verb,集中；浓缩,to focus; to make stronger,Students must concen
 concept,n,概念；观念,an idea or principle,Natural selection is a central concept in biology.,academic/general/curated/NGSL,basic concept;concept of;new concept,/ˈkɒnsept/,A2,1211,NGSL
 conclude,verb,得出结论；结束,to decide after reasoning; to end,The researchers concluded that noise affected sleep quality.,academic/research/curated/NGSL,conclude that;conclude a meeting;to conclude,/kənˈkluːd/,A2,1353,NGSL
 concrete,adj/n,具体的；混凝土,real and specific; building material,The speaker used concrete examples to explain the theory.,academic/writing/curated/NGSL,concrete wall;concrete example;concrete plan,/ˈkɒŋkriːt/,B2,2566,NGSL
-confer,verb,授予；商议,to grant; to discuss,The committee conferred before announcing the decision.,academic/general/curated,,,,,
+confer,verb,授予；商议,to grant; to discuss,The committee conferred before announcing the decision.,academic/general/curated,,/kənˈfɝ/,,,
 confirm,verb,证实；确认,to prove or show that something is true,Further tests confirmed the original hypothesis.,academic/research/curated/NGSL,confirm a booking;confirm that;please confirm,/kənˈfɜːm/,A2,1204,NGSL
 consequence,n,结果；后果,a result or effect,Soil erosion is a consequence of deforestation.,environment/curated/NGSL,as a consequence;serious consequence;face the consequences,/ˈkɒnsɪkwəns/,A2,1226,NGSL
 considerable,adj,相当大的；重要的,large in amount or degree,The project required considerable time and money.,academic/general/curated/NGSL,considerable amount;considerable effort;considerable risk,/kənˈsɪdərəbl/,B1,1669,NGSL
@@ -52,45 +52,45 @@ consistent,adj,一致的；持续的,not changing; in agreement,The results were
 constitute,verb,构成；组成,to form or make up,Women constitute a large share of the workforce.,academic/social_science/curated/NGSL,constitute a crime;constitute a majority;constitute a team,/ˈkɒnstɪtjuːt/,B1,2355,NGSL
 constraint,n,限制；约束,a limit or restriction,Budget constraints delayed the experiment.,academic/general/curated/NGSL,time constraint;budget constraint;legal constraint,/kənˈstreɪnt/,B2,2551,NGSL
 consume,verb,消耗；消费,to use up or eat,Modern cities consume large amounts of energy.,environment/society/curated/NGSL,consume energy;consume food;time consume,/kənˈsjuːm/,B2,2656,NGSL
-contaminate,verb,污染；弄脏,to make impure or harmful,Industrial waste can contaminate groundwater.,environment/curated,,,,,
+contaminate,verb,污染；弄脏,to make impure or harmful,Industrial waste can contaminate groundwater.,environment/curated,,/kənˈtæməˌneɪt/,,,
 context,n,背景；语境,the situation around something,Words are easier to understand in context.,academic/language/curated/NGSL,in context;historical context;out of context,/ˈkɒntekst/,A2,1047,NGSL
-contradict,verb,反驳；与...矛盾,to say or show the opposite,The new evidence contradicts the earlier claim.,academic/writing/curated,,,,,
+contradict,verb,反驳；与...矛盾,to say or show the opposite,The new evidence contradicts the earlier claim.,academic/writing/curated,,/ˌkɑntɹəˈdɪkt/,,,
 contribute,verb,贡献；促成,to give or help cause,Several factors contribute to economic growth.,academic/general/curated/NGSL,contribute to;contribute money;contribute ideas,/kənˈtrɪbjuːt/,A2,1236,NGSL
 conventional,adj,传统的；常规的,usual or traditional,Conventional farming relies heavily on chemical fertilizers.,society/environment/curated/NGSL,conventional wisdom;conventional method;conventional medicine,/kənˈvenʃənl/,B1,2306,NGSL
 convert,verb,转换；改变,to change from one form to another,Solar panels convert sunlight into electricity.,technology/science/curated/NGSL,convert into;convert to;convert energy,/kənˈvɜːt/,B1,2108,NGSL
 core,n/adj,核心；核心的,the central or most important part,The core argument appears in the first paragraph.,academic/writing/curated/NGSL,core value;core team;at the core,/kɔː(r)/,B1,1828,NGSL
-criteria,n,标准；准则,standards used for judging,Applicants must meet several criteria.,academic/general/curated,,,,,
+criteria,n,标准；准则,standards used for judging,Applicants must meet several criteria.,academic/general/curated,,/kɹaɪˈtɪɹiə/,,,
 crucial,adj,关键的；至关重要的,extremely important,Reliable data are crucial for scientific research.,academic/research/curated/NGSL,crucial role;crucial moment;crucial decision,/ˈkruːʃl/,B1,1981,NGSL
-cultivate,verb,培养；耕作,to develop or grow,Farmers cultivate crops in fertile valleys.,agriculture/general/curated,,,,,
+cultivate,verb,培养；耕作,to develop or grow,Farmers cultivate crops in fertile valleys.,agriculture/general/curated,,/ˈkəɫtəˌveɪt/,,,
 decline,verb/n,下降；衰退,to decrease; a decrease,The population began to decline after the habitat changed.,biology/social_science/curated/NGSL,in decline;decline an offer;sharp decline,/dɪˈklaɪn/,A2,1127,NGSL
-deduce,verb,推断；演绎,to reach a conclusion from evidence,"From the fossils, scientists deduced how the animal moved.",academic/research/curated,,,,,
-deficient,adj,不足的；缺乏的,lacking something necessary,A diet deficient in iron can cause health problems.,health/science/curated,,,,,
+deduce,verb,推断；演绎,to reach a conclusion from evidence,"From the fossils, scientists deduced how the animal moved.",academic/research/curated,,/dɪˈdus/,,,
+deficient,adj,不足的；缺乏的,lacking something necessary,A diet deficient in iron can cause health problems.,health/science/curated,,/dɪˈfɪʃənt/,,,
 demonstrate,verb,证明；展示,to show clearly,The experiment demonstrates how pressure affects boiling point.,academic/research/curated/NGSL,demonstrate how;demonstrate that;demonstrate against,/ˈdemənstreɪt/,A2,1270,NGSL
-dense,adj,密集的；浓厚的,closely packed,Dense forests cover much of the region.,environment/general/curated,,,,,
+dense,adj,密集的；浓厚的,closely packed,Dense forests cover much of the region.,environment/general/curated,,/ˈdɛns/,,,
 derive,verb,源自；获得,to come from or obtain,Many English words derive from Latin.,language/academic/curated/NGSL,derive from;derive pleasure;derive benefit,/dɪˈraɪv/,B1,1980,NGSL
 detect,verb,发现；探测,to notice or discover,Instruments can detect small changes in temperature.,science/technology/curated/NGSL,detect a problem;detect smoke;hard to detect,/dɪˈtekt/,B1,2343,NGSL
-deviation,n,偏差；背离,a difference from a standard or expected value,The graph shows a slight deviation from the predicted trend.,academic/statistics/curated,,,,,
+deviation,n,偏差；背离,a difference from a standard or expected value,The graph shows a slight deviation from the predicted trend.,academic/statistics/curated,,/ˌdiviˈeɪʃən/,,,
 device,n,装置；设备,a tool or piece of equipment,The device measures air pressure.,technology/science/curated/NGSL,electronic device;mobile device;safety device,/dɪˈvaɪs/,B1,1523,NGSL
-diminish,verb,减少；削弱,to become or make smaller,Resources diminish when they are used too quickly.,environment/general/curated,,,,,
+diminish,verb,减少；削弱,to become or make smaller,Resources diminish when they are used too quickly.,environment/general/curated,,/dɪˈmɪnɪʃ/,,,
 distinct,adj,明显不同的；清楚的,clearly different or separate,The two species have distinct patterns of behavior.,biology/general/curated/NGSL,distinct difference;distinct from;distinct voice,/dɪˈstɪŋkt/,B2,2569,NGSL
-diverse,adj,多样的；不同的,varied; including many kinds,A diverse ecosystem is often more stable.,biology/environment/curated,,,,,
+diverse,adj,多样的；不同的,varied; including many kinds,A diverse ecosystem is often more stable.,biology/environment/curated,,"/daɪˈvɝs/, /dɪˈvɝs/",,,
 domestic,adj,国内的；家养的,related to home or one country,Domestic demand increased during the decade.,society/economics/curated/NGSL,domestic flight;domestic market;domestic violence,/dəˈmestɪk/,A2,1452,NGSL
-dominant,adj,占主导的；显性的,most powerful or common,Oak trees are dominant in this forest.,biology/general/curated,,,,,
-duration,n,持续时间,the length of time something lasts,The duration of the eclipse was unusually long.,time/science/curated,,,,,
-dynamic,adj,动态的；有活力的,constantly changing or active,Climate is a dynamic system.,science/general/curated,,,,,
-ecology,n,生态学,the study of relationships among organisms and environments,Ecology helps explain interactions within a habitat.,biology/environment/curated,,,,,
+dominant,adj,占主导的；显性的,most powerful or common,Oak trees are dominant in this forest.,biology/general/curated,,/ˈdɑmənənt/,,,
+duration,n,持续时间,the length of time something lasts,The duration of the eclipse was unusually long.,time/science/curated,,/dʊˈɹeɪʃən/,,,
+dynamic,adj,动态的；有活力的,constantly changing or active,Climate is a dynamic system.,science/general/curated,,/daɪˈnæmɪk/,,,
+ecology,n,生态学,the study of relationships among organisms and environments,Ecology helps explain interactions within a habitat.,biology/environment/curated,,"/iˈkɑɫədʒi/, /ɪˈkɑɫədʒi/",,,
 efficient,adj,高效的；有效率的,using little waste,Efficient engines reduce fuel consumption.,technology/environment/curated/NGSL,energy efficient;efficient system;highly efficient,/ɪˈfɪʃnt/,B1,1967,NGSL
-elaborate,adj/verb,复杂精细的；详述,detailed; to explain more,The lecturer asked the student to elaborate on her answer.,academic/speaking/curated,,,,,
+elaborate,adj/verb,复杂精细的；详述,detailed; to explain more,The lecturer asked the student to elaborate on her answer.,academic/speaking/curated,,"/ɪˈlæbɝət/, /ɪˈlæbɝˌeɪt/",,,
 element,n,元素；要素,a basic part,Carbon is an important element in organic compounds.,science/general/curated/NGSL,key element;element of;chemical element,/ˈelɪmənt/,A2,1028,NGSL
 emerge,verb,出现；显现,to appear or become known,A new theory emerged from the data.,academic/research/curated/NGSL,emerge from;emerge as;new problems emerge,/ɪˈmɜːdʒ/,A2,1209,NGSL
 emphasis,n,强调；重点,special importance,The course places emphasis on critical thinking.,academic/education/curated/NGSL,place emphasis on;strong emphasis;special emphasis,/ˈemfəsɪs/,B1,2029,NGSL
-empirical,adj,经验的；实证的,based on observation or experiment,Empirical evidence supports the hypothesis.,academic/research/curated,,,,,
+empirical,adj,经验的；实证的,based on observation or experiment,Empirical evidence supports the hypothesis.,academic/research/curated,,/ˌɛmˈpɪɹɪkəɫ/,,,
 enable,verb,使能够；使可能,to make possible,Technology enables scientists to collect data remotely.,technology/general/curated/NGSL,enable someone to;enable access;enable features,/ɪˈneɪbl/,A2,1350,NGSL
 encounter,verb/n,遇到；遭遇,to meet or experience,Researchers may encounter unexpected results.,academic/general/curated/NGSL,encounter problems;chance encounter;encounter with,/ɪnˈkaʊntə(r)/,B1,1910,NGSL
 enhance,verb,提高；增强,to improve or increase,Good lighting can enhance productivity.,general/technology/curated/NGSL,enhance performance;enhance quality;enhance security,/ɪnˈhɑːns/,B1,1887,NGSL
 enormous,adj,巨大的；庞大的,very large,The glacier exerted enormous pressure on the valley floor.,earth_science/curated/NGSL,enormous amount;enormous pressure;enormous success,/ɪˈnɔːməs/,B1,1778,NGSL
 equivalent,adj/n,相等的；等价物,equal in value or meaning,One metric ton is equivalent to one thousand kilograms.,science/general/curated/NGSL,equivalent to;roughly equivalent;English equivalent,/ɪˈkwɪvələnt/,B1,2047,NGSL
-erode,verb,侵蚀；削弱,to wear away gradually,Wind and water erode exposed rock.,earth_science/curated,,,,,
+erode,verb,侵蚀；削弱,to wear away gradually,Wind and water erode exposed rock.,earth_science/curated,,"/ˈiɹoʊd/, /ɪˈɹoʊd/",,,
 establish,verb,建立；确立,to create or prove,The study established a link between sleep and memory.,academic/research/curated/NGSL,establish a company;establish contact;well established,/ɪˈstæblɪʃ/,A2,696,NGSL
 estimate,verb/n,估计；估算,to judge roughly,Experts estimate the age of the ruins at two thousand years.,academic/research/curated/NGSL,rough estimate;estimate that;estimate cost,/ˈestɪmeɪt/,A2,997,NGSL
 evaluate,verb,评估；评价,to judge value or quality,Students evaluate sources before using them in essays.,academic/writing/curated/NGSL,evaluate performance;evaluate a plan;carefully evaluate,/ɪˈvæljueɪt/,B1,2137,NGSL
@@ -99,127 +99,127 @@ evolve,verb,进化；逐渐发展,to develop gradually,Species evolve over many 
 exceed,verb,超过；超出,to go beyond a limit,Demand exceeded the factory's production capacity.,economics/general/curated/NGSL,exceed the limit;exceed expectations;not exceed,/ɪkˈsiːd/,B2,2506,NGSL
 exclude,verb,排除；不包括,to leave out,The survey excluded incomplete responses.,academic/research/curated/NGSL,exclude from;exclude women;exclude the possibility,/ɪkˈskluːd/,B1,2086,NGSL
 expand,verb,扩大；扩展,to become or make larger,The city expanded rapidly after the railway was built.,society/history/curated/NGSL,expand business;expand into;expand on,/ɪkˈspænd/,A2,1319,NGSL
-explicit,adj,明确的；清楚的,clearly stated,The professor gave explicit instructions for the assignment.,academic/general/curated,,,,,
-exploit,verb,利用；剥削,to use for benefit, sometimes unfairly,Humans exploit natural resources for energy and materials./curated,,,,,
+explicit,adj,明确的；清楚的,clearly stated,The professor gave explicit instructions for the assignment.,academic/general/curated,,/ɪksˈpɫɪsət/,,,
+exploit,verb,利用；剥削,to use for benefit, sometimes unfairly,Humans exploit natural resources for energy and materials./curated,,/ˌɛksˈpɫɔɪt/,,,
 extract,verb/n,提取；摘录,to remove or take out,Scientists extract DNA from cells.,biology/research/curated/NGSL,extract information;vanilla extract;extract from,/ɪkˈstrækt/,B2,2644,NGSL
-facilitate,verb,促进；使便利,to make easier,Diagrams facilitate understanding of complex systems.,academic/general/curated,,,,,
+facilitate,verb,促进；使便利,to make easier,Diagrams facilitate understanding of complex systems.,academic/general/curated,,/fəˈsɪɫəˌteɪt/,,,
 factor,n,因素；因子,one cause or element,Rainfall is a major factor in crop growth.,academic/science/curated/NGSL,key factor;risk factor;factor in,/ˈfæktə/,A2,636,NGSL
-finite,adj,有限的,having limits,Fresh water is a finite resource.,environment/general/curated,,,,,
-fluctuate,verb,波动；起伏,to change irregularly,Temperatures fluctuate throughout the day.,science/general/curated,,,,,
+finite,adj,有限的,having limits,Fresh water is a finite resource.,environment/general/curated,,/ˈfaɪˌnaɪt/,,,
+fluctuate,verb,波动；起伏,to change irregularly,Temperatures fluctuate throughout the day.,science/general/curated,,/ˈfɫəktʃəˌweɪt/,,,
 foundation,n,基础；地基,the base or support,Mathematics provides a foundation for physics.,academic/general/curated/NGSL,lay the foundation;solid foundation;charity foundation,/faʊnˈdeɪʃn/,B1,2175,NGSL
 framework,n,框架；体系,a basic structure for ideas or systems,The theory offers a framework for analyzing behavior.,academic/social_science/curated/NGSL,legal framework;theoretical framework;within a framework,/ˈfreɪmwɜːk/,B1,2042,NGSL
 function,n/verb,功能；运作,the purpose of something; to work,The function of roots is to absorb water and nutrients.,biology/general/curated/NGSL,main function;function as;body function,/ˈfʌŋkʃn/,A2,702,NGSL
 generate,verb,产生；生成,to produce or create,Wind turbines generate electricity.,technology/environment/curated/NGSL,generate electricity;generate ideas;generate income,/ˈdʒenəreɪt/,A2,1424,NGSL
-gradual,adj,逐渐的；渐进的,happening slowly,The transition was gradual rather than sudden.,time/general/curated,,,,,
-habitat,n,栖息地,the natural home of a plant or animal,Wetlands provide habitat for many birds.,biology/environment/curated,,,,,
+gradual,adj,逐渐的；渐进的,happening slowly,The transition was gradual rather than sudden.,time/general/curated,,/ˈɡɹædʒuəɫ/,,,
+habitat,n,栖息地,the natural home of a plant or animal,Wetlands provide habitat for many birds.,biology/environment/curated,,/ˈhæbəˌtæt/,,,
 hypothesis,n,假设；假说,a testable explanation,The hypothesis was tested through repeated experiments.,academic/research/curated/NGSL,test a hypothesis;working hypothesis;scientific hypothesis,/haɪˈpɒθəsɪs/,B2,2771,NGSL
-identical,adj,完全相同的,exactly the same,The twins gave identical answers.,general/curated,,,,,
+identical,adj,完全相同的,exactly the same,The twins gave identical answers.,general/curated,,/aɪˈdɛntɪkəɫ/,,,
 illustrate,verb,说明；阐明,to explain with examples or pictures,The chart illustrates changes in population size.,academic/writing/curated/NGSL,illustrate a point;illustrate with examples;well illustrated,/ˈɪləstreɪt/,B1,1815,NGSL
 impact,n/verb,影响；冲击,a strong effect; to affect,Agriculture has a major impact on water use.,environment/society/curated/NAWL,have an impact;environmental impact;impact on,/ˈɪmpækt/,B2,2913,NAWL
 implement,verb,实施；执行,to put into action,The school implemented a new policy.,society/education/curated/NGSL,implement a plan;implement changes;implement policy,/ˈɪmplɪment/,B1,1738,NGSL
 implication,n,含义；影响,a possible result or meaning,The discovery has important implications for medicine.,academic/research/curated/NGSL,political implication;legal implication;by implication,/ˌɪmplɪˈkeɪʃn/,B1,1869,NGSL
 imply,verb,暗示；意味着,to suggest without saying directly,The data imply a connection between diet and health.,academic/writing/curated/NGSL,imply that;strongly imply;imply consent,/ɪmˈplaɪ/,B1,1816,NGSL
 incentive,n,激励；诱因,something that encourages action,Tax credits can be an incentive for clean energy use.,economics/society/curated/NGSL,financial incentive;provide an incentive;tax incentive,/ɪnˈsentɪv/,B1,2383,NGSL
-incline,verb/n,倾向；斜坡,to tend toward; a slope,People may incline toward familiar solutions.,general/curated,,,,,
+incline,verb/n,倾向；斜坡,to tend toward; a slope,People may incline toward familiar solutions.,general/curated,,"/ˈɪnkɫaɪn/, /ɪnˈkɫaɪn/",,,
 indicate,verb,表明；指出,to show or point out,The results indicate a need for further study.,academic/research/curated/NGSL,indicate that;indicate a change;clearly indicate,/ˈɪndɪkeɪt/,A2,818,NGSL
-indigenous,adj,本土的；土著的,native to a place,Indigenous plants are adapted to local conditions.,biology/culture/curated,,,,,
-inevitable,adj,不可避免的,certain to happen,Some degree of change is inevitable in dynamic systems.,academic/general/curated,,,,,
-infer,verb,推断；推理,to conclude from evidence,Readers can infer the author's attitude from the examples.,academic/reading/curated,,,,,
-infrastructure,n,基础设施,basic systems such as roads and power,Strong infrastructure supports economic development.,society/economics/curated,,,,,
-inhibit,verb,抑制；阻碍,to slow down or prevent,Cold temperatures inhibit the growth of some bacteria.,biology/science/curated,,,,,
+indigenous,adj,本土的；土著的,native to a place,Indigenous plants are adapted to local conditions.,biology/culture/curated,,/ˌɪnˈdɪdʒənəs/,,,
+inevitable,adj,不可避免的,certain to happen,Some degree of change is inevitable in dynamic systems.,academic/general/curated,,/ˌɪˈnɛvətəbəɫ/,,,
+infer,verb,推断；推理,to conclude from evidence,Readers can infer the author's attitude from the examples.,academic/reading/curated,,/ˌɪnˈfɝ/,,,
+infrastructure,n,基础设施,basic systems such as roads and power,Strong infrastructure supports economic development.,society/economics/curated,,/ˌɪnfɹəˈstɹəktʃɝ/,,,
+inhibit,verb,抑制；阻碍,to slow down or prevent,Cold temperatures inhibit the growth of some bacteria.,biology/science/curated,,/ˌɪnˈhɪbət/,,,
 initial,adj,最初的；开始的,at the beginning,The initial results were surprising.,academic/research/curated/NGSL,initial stage;initial reaction;initial letter,/ɪˈnɪʃl/,A2,1280,NGSL
-innovate,verb,创新；革新,to introduce new ideas or methods,Companies innovate to remain competitive.,technology/economics/curated,,,,,
-inspect,verb,检查；视察,to examine carefully,Engineers inspect bridges for structural damage.,engineering/general/curated,,,,,
+innovate,verb,创新；革新,to introduce new ideas or methods,Companies innovate to remain competitive.,technology/economics/curated,,"/ˈɪnəˌveɪt/, /ˈɪnoʊˌveɪt/",,,
+inspect,verb,检查；视察,to examine carefully,Engineers inspect bridges for structural damage.,engineering/general/curated,,/ˌɪnˈspɛkt/,,,
 integrate,verb,整合；融合,to combine into a whole,"The program integrates reading, writing, and discussion.",academic/education/curated/NGSL,integrate into;integrate systems;fully integrated,/ˈɪntɪɡreɪt/,B1,1953,NGSL
 intense,adj,强烈的；剧烈的,very strong,Intense sunlight can damage delicate plants.,science/general/curated/NGSL,intense heat;intense pain;intense pressure,/ɪnˈtens/,B2,2561,NGSL
-interact,verb,相互作用；交流,to affect or communicate with each other,Predators and prey interact within an ecosystem.,biology/general/curated,,,,,
+interact,verb,相互作用；交流,to affect or communicate with each other,Predators and prey interact within an ecosystem.,biology/general/curated,,"/ˌɪnɝˈækt/, /ˌɪntɝˈækt/",,,
 interpret,verb,解释；解读,to explain meaning,Historians interpret documents from the past.,academic/history/curated/NGSL,interpret data;interpret as;interpret for,/ɪnˈtɜːprɪt/,B1,2230,NGSL
-interval,n,间隔；区间,a period or space between things,Measurements were taken at ten-minute intervals.,academic/research/curated,,,,,
-intrinsic,adj,内在的；固有的,belonging naturally,Some materials have intrinsic magnetic properties.,science/general/curated,,,,,
+interval,n,间隔；区间,a period or space between things,Measurements were taken at ten-minute intervals.,academic/research/curated,,/ˈɪntɝvəɫ/,,,
+intrinsic,adj,内在的；固有的,belonging naturally,Some materials have intrinsic magnetic properties.,science/general/curated,,/ˌɪnˈtɹɪnsɪk/,,,
 investigate,verb,调查；研究,to examine systematically,The team investigated the source of the contamination.,academic/research/curated/NGSL,investigate a crime;investigate further;police investigate,/ɪnˈvestɪɡeɪt/,B1,1531,NGSL
 isolate,verb,隔离；分离,to separate from others,Scientists isolated the compound from the plant.,science/research/curated/NGSL,isolate a patient;feel isolated;isolate from,/ˈaɪsəleɪt/,B1,2078,NGSL
 justify,verb,证明...合理；为...辩护,to give a reason for,The author uses statistics to justify her claim.,academic/writing/curated/NGSL,justify a decision;hard to justify;justify the cost,/ˈdʒʌstɪfaɪ/,B1,2120,NGSL
 layer,n,层；层次,a sheet or level,Sedimentary rocks form in layers.,earth_science/curated/NGSL,a layer of;top layer;protective layer,/ˈleɪə(r)/,B1,2022,NGSL
-legitimate,adj,合法的；合理的,lawful or reasonable,The question is legitimate and deserves attention.,academic/general/curated,,,,,
+legitimate,adj,合法的；合理的,lawful or reasonable,The question is legitimate and deserves attention.,academic/general/curated,,/ɫəˈdʒɪtəmət/,,,
 maintain,verb,维持；主张,to keep; to claim,The museum maintains a large collection of artifacts.,academic/culture/curated/NGSL,maintain contact;maintain a car;maintain that,/meɪnˈteɪn/,A2,942,NGSL
-manifest,verb/adj,显示；明显的,to show clearly; obvious,Stress may manifest in physical symptoms.,health/general/curated,,,,,
-manual,adj/n,手工的；手册,done by hand; a guidebook,The manual explains how to operate the instrument.,technology/general/curated,,,,,
+manifest,verb/adj,显示；明显的,to show clearly; obvious,Stress may manifest in physical symptoms.,health/general/curated,,/ˈmænəˌfɛst/,,,
+manual,adj/n,手工的；手册,done by hand; a guidebook,The manual explains how to operate the instrument.,technology/general/curated,,/ˈmænjuəɫ/,,,
 mechanism,n,机制；机械装置,a process or system that produces a result,Photosynthesis is the mechanism by which plants make food.,science/biology/curated/NGSL,defence mechanism;market mechanism;mechanism of action,/ˈmekənɪzəm/,B1,1860,NGSL
-mediate,verb,调解；调停,to help settle a disagreement,A neutral group mediated the dispute.,society/general/curated,,,,,
-migrate,verb,迁徙；移居,to move from one place to another,Many birds migrate south for the winter.,biology/general/curated,,,,,
-minimal,adj,最小的；极少的,very small in amount,The treatment had minimal side effects.,health/science/curated,,,,,
+mediate,verb,调解；调停,to help settle a disagreement,A neutral group mediated the dispute.,society/general/curated,,/ˈmidiˌeɪt/,,,
+migrate,verb,迁徙；移居,to move from one place to another,Many birds migrate south for the winter.,biology/general/curated,,/ˈmaɪˌɡɹeɪt/,,,
+minimal,adj,最小的；极少的,very small in amount,The treatment had minimal side effects.,health/science/curated,,/ˈmɪnəməɫ/,,,
 modify,verb,修改；改变,to change slightly,The design was modified to reduce cost.,technology/general/curated/NGSL,modify a plan;slightly modify;modify behaviour,/ˈmɒdɪfaɪ/,B2,2482,NGSL
 monitor,verb/n,监测；监视器,to watch or check over time,Scientists monitor air quality in urban areas.,environment/technology/curated/NGSL,monitor progress;computer monitor;class monitor,/ˈmɒnɪtə(r)/,A2,1375,NGSL
 mutual,adj,相互的；共同的,shared by two or more sides,The agreement was based on mutual benefit.,society/general/curated/NGSL,mutual respect;mutual friend;by mutual agreement,/ˈmjuːtʃuəl/,B2,2437,NGSL
 nevertheless,adv,然而；尽管如此,despite that,"The method is expensive; nevertheless, it is highly accurate.",academic/writing/curated/NGSL,nevertheless true;but nevertheless;nevertheless decide,/ˌnevəðəˈles/,B1,1558,NGSL
-neutral,adj,中立的；中性的,not supporting either side; not acidic or basic,Pure water is nearly neutral.,science/general/curated,,,,,
+neutral,adj,中立的；中性的,not supporting either side; not acidic or basic,Pure water is nearly neutral.,science/general/curated,,/ˈnutɹəɫ/,,,
 notion,n,概念；想法,an idea or belief,The notion of sustainability is central to the course.,academic/general/curated/NGSL,vague notion;notion of;popular notion,/ˈnəʊʃn/,B1,1617,NGSL
 objective,adj/n,客观的；目标,based on facts; a goal,The study used objective criteria to evaluate performance.,academic/research/curated/NGSL,main objective;objective view;set an objective,/əbˈdʒektɪv/,A2,1400,NGSL
-obtain,verb,获得；得到,to get,The researchers obtained samples from three sites.,academic/research/curated,,,,,
+obtain,verb,获得；得到,to get,The researchers obtained samples from three sites.,academic/research/curated,,/əbˈteɪn/,,,
 occupy,verb,占据；占用,to take up space or time,The forest occupies a narrow strip along the river.,space/environment/curated/NGSL,occupy a seat;occupy time;occupy territory,/ˈɒkjupaɪ/,B1,1928,NGSL
 occur,verb,发生；出现,to happen,Earthquakes occur along fault lines.,earth_science/curated/NGSL,occur to;occur in;rarely occur,/əˈkɜː/,A2,718,NGSL
-offset,verb/n,抵消；补偿,to balance or reduce an effect,Planting trees can offset some carbon emissions.,environment/economics/curated,,,,,
-ongoing,adj,持续的；进行中的,continuing,The ongoing study tracks students for five years.,academic/research/curated,,,,,
+offset,verb/n,抵消；补偿,to balance or reduce an effect,Planting trees can offset some carbon emissions.,environment/economics/curated,,"/ˈɔfˌsɛt/, /ɔfˈsɛt/",,,
+ongoing,adj,持续的；进行中的,continuing,The ongoing study tracks students for five years.,academic/research/curated,,"/ˈɑnˌɡoʊɪŋ/, /ˈɔnˌɡoʊɪŋ/",,,
 option,n,选择；选项,a choice,Students have the option to take an advanced seminar.,academic/education/curated/NGSL,have an option;best option;option of,/ˈɒpʃn/,A2,859,NGSL
-orient,verb,使适应；确定方向,to position or prepare,The map helps visitors orient themselves in the city.,space/general/curated,,,,,
+orient,verb,使适应；确定方向,to position or prepare,The map helps visitors orient themselves in the city.,space/general/curated,,/ˈɔɹiˌɛnt/,,,
 overall,adj/adv,总体的；总体上,including everything,"Overall, the evidence supports the theory.",academic/writing/curated/NGSL,overall effect;overall score;overall view,/ˌəʊvərˈɔːl/,A2,1111,NGSL
 parallel,adj/n,平行的；类似的,side by side and never meeting; similar,The two studies reached parallel conclusions.,academic/general/curated/NGSL,in parallel;draw a parallel;parallel lines,/ˈpærəlel/,B1,2277,NGSL
-parameter,n,参数；限制,a measurable factor or limit,The model includes parameters for temperature and pressure.,science/statistics/curated,,,,,
+parameter,n,参数；限制,a measurable factor or limit,The model includes parameters for temperature and pressure.,science/statistics/curated,,/pɝˈæmətɝ/,,,
 participate,verb,参与；参加,to take part,Students participate in laboratory discussions.,academic/education/curated/NGSL,participate in;actively participate;participate fully,/pɑːˈtɪsɪpeɪt/,A2,1466,NGSL
 perceive,verb,察觉；理解,to notice or understand,People perceive risk in different ways.,psychology/general/curated/NGSL,perceive as;perceive a change;widely perceive,/pəˈsiːv/,B1,2101,NGSL
-periodic,adj,周期性的；定期的,happening at regular times,Periodic droughts affect agriculture in the region.,environment/time/curated,,,,,
-persist,verb,坚持；持续存在,to continue,The problem persisted despite several attempts to fix it.,general/curated,,,,,
+periodic,adj,周期性的；定期的,happening at regular times,Periodic droughts affect agriculture in the region.,environment/time/curated,,/ˌpɪɹiˈɑdɪk/,,,
+persist,verb,坚持；持续存在,to continue,The problem persisted despite several attempts to fix it.,general/curated,,/pɝˈsɪst/,,,
 perspective,n,观点；视角,a way of seeing or thinking,The passage presents the issue from an economic perspective.,academic/reading/curated/NGSL,from the perspective of;new perspective;in perspective,/pəˈspektɪv/,A2,1494,NGSL
 phenomenon,n,现象,something observed or experienced,Auroras are a natural phenomenon caused by solar particles.,science/curated/NGSL,natural phenomenon;social phenomenon;strange phenomenon,/fəˈnɒmɪnən/,B1,2094,NGSL
 phase,n,阶段；相位,a stage in a process,The project entered its final phase.,academic/general/curated/NGSL,first phase;phase of;phase out,/feɪz/,B1,1695,NGSL
-plausible,adj,貌似合理的；可信的,seeming reasonable or possible,The explanation is plausible but needs more evidence.,academic/writing/curated,,,,,
+plausible,adj,貌似合理的；可信的,seeming reasonable or possible,The explanation is plausible but needs more evidence.,academic/writing/curated,,/ˈpɫɔzəbəɫ/,,,
 portion,n,部分；一份,a part of a whole,A large portion of the budget went to transportation.,academic/general/curated/NGSL,large portion;portion of;fair portion,/ˈpɔːʃn/,B1,2227,NGSL
-precede,verb,先于；在...之前,to come before,A brief introduction precedes each chapter.,academic/writing/curated,,,,,
-precipitate,verb/n,促成；沉淀物,to cause suddenly; solid formed from a solution,Cooling can precipitate crystals from the solution.,chemistry/science/curated,,,,,
+precede,verb,先于；在...之前,to come before,A brief introduction precedes each chapter.,academic/writing/curated,,/pɹɪˈsid/,,,
+precipitate,verb/n,促成；沉淀物,to cause suddenly; solid formed from a solution,Cooling can precipitate crystals from the solution.,chemistry/science/curated,,/pɹɪˈsɪpɪˌteɪt/,,,
 precise,adj,精确的；准确的,exact,Precise timing is required for the experiment.,academic/research/curated/NGSL,precise measurement;precise moment;be precise,/prɪˈsaɪs/,B2,2720,NGSL
 predict,verb,预测；预言,to say what will happen,Models predict that sea levels will continue to rise.,science/environment/curated/NGSL,predict the future;predict that;hard to predict,/prɪˈdɪkt/,B1,1559,NGSL
-predominant,adj,主要的；占优势的,most common or important,Rice is the predominant crop in the valley.,agriculture/general/curated,,,,,
+predominant,adj,主要的；占优势的,most common or important,Rice is the predominant crop in the valley.,agriculture/general/curated,,/pɹɪˈdɑmənənt/,,,
 preserve,verb,保护；保存,to keep safe or unchanged,Laws help preserve historic buildings.,history/society/curated/NGSL,preserve food;preserve tradition;preserve the environment,/prɪˈzɜːv/,B1,1933,NGSL
 primary,adj,主要的；初级的,main or first,The primary goal is to reduce pollution.,academic/general/curated/NGSL,primary school;primary goal;primary care,/ˈpraɪməri/,A2,1065,NGSL
 principle,n,原则；原理,a basic rule or belief,The principle of conservation of energy is fundamental in physics.,science/curated/NGSL,basic principle;in principle;guiding principle,/ˈprɪnsəpl/,A2,1069,NGSL
 process,n/verb,过程；处理,a series of steps; to handle,Digestion is a process that breaks down food.,science/biology/curated/NGSL,in the process;process of;due process,/ˈprəʊses/,A1,286,NGSL
-prohibit,verb,禁止,to forbid,Regulations prohibit dumping waste into rivers.,law/environment/curated,,,,,
+prohibit,verb,禁止,to forbid,Regulations prohibit dumping waste into rivers.,law/environment/curated,,/pɹoʊˈhɪbət/,,,
 promote,verb,促进；推广,to encourage or support,The policy promotes public transportation.,society/environment/curated/NGSL,promote sales;promote to;promote health,/prəˈməʊt/,A2,1290,NGSL
 proportion,n,比例；部分,a part compared with a whole,A high proportion of the population lives in cities.,statistics/society/curated/NGSL,in proportion;large proportion;out of proportion,/prəˈpɔːʃn/,B1,1661,NGSL
 prospect,n,前景；可能性,a possibility or expected future,The prospect of cheaper solar power attracted investors.,economics/technology/curated/NGSL,job prospect;bright prospect;prospect of,/ˈprɒspekt/,B1,1947,NGSL
 protocol,n,规程；协议,a set of rules or procedures,The laboratory follows a strict safety protocol.,academic/research/curated/NAWL,safety protocol;follow protocol;internet protocol,/ˈprəʊtəkɒl/,B2,2984,NAWL
 publication,n,出版物；发表,the act of publishing or a published work,Publication of the findings took several months.,academic/research/curated/NGSL,scientific publication;date of publication;online publication,/ˌpʌblɪˈkeɪʃn/,B1,2039,NGSL
-qualitative,adj,定性的,related to qualities rather than numbers,The study combined qualitative interviews with statistics.,academic/research/curated,,,,,
-quantitative,adj,定量的,related to numbers or amounts,Quantitative data can be analyzed with statistical methods.,academic/research/curated,,,,,
+qualitative,adj,定性的,related to qualities rather than numbers,The study combined qualitative interviews with statistics.,academic/research/curated,,/ˈkwɑɫəˌteɪtɪv/,,,
+quantitative,adj,定量的,related to numbers or amounts,Quantitative data can be analyzed with statistical methods.,academic/research/curated,,/ˈkwɑntɪˌteɪtɪv/,,,
 radical,adj,根本的；激进的,major and complete; extreme,The invention brought radical changes to manufacturing.,history/technology/curated/NGSL,radical change;radical idea;radical reform,/ˈrædɪkl/,B1,2244,NGSL
 range,n/verb,范围；变化,to vary between limits; a span,Temperatures range from mild to extremely cold.,science/general/curated/NGSL,a wide range;age range;range from,/reɪndʒ/,A1,516,NGSL
 ratio,n,比率；比例,a relationship between two quantities,The ratio of students to teachers improved.,statistics/education/curated/NGSL,student-teacher ratio;high ratio;in a ratio of,/ˈreɪʃiəʊ/,B1,2158,NGSL
 react,verb,反应；起反应,to respond or change chemically,Metals react differently when exposed to oxygen.,chemistry/science/curated/NGSL,react to;react quickly;react angrily,/riˈækt/,B1,2375,NGSL
 recover,verb,恢复；重新获得,to return to a normal state,The ecosystem slowly recovered after the fire.,environment/biology/curated/NGSL,recover from;recover quickly;recover data,/rɪˈkʌvə(r)/,B1,1629,NGSL
-refine,verb,改进；精炼,to improve by small changes,The team refined the model after collecting more data.,academic/research/curated,,,,,
+refine,verb,改进；精炼,to improve by small changes,The team refined the model after collecting more data.,academic/research/curated,,"/ɹəˈfaɪn/, /ɹɪˈfaɪn/",,,
 region,n,地区；区域,an area,The region is known for volcanic activity.,geography/general/curated/NGSL,northern region;in the region of;mountain region,/ˈriːdʒən/,A2,677,NGSL
-reinforce,verb,加强；强化,to strengthen,Examples reinforce the speaker's main point.,academic/writing/curated,,,,,
+reinforce,verb,加强；强化,to strengthen,Examples reinforce the speaker's main point.,academic/writing/curated,,/ˌɹiɪnˈfɔɹs/,,,
 reject,verb,拒绝；驳回,to refuse to accept,The committee rejected the proposal.,academic/general/curated/NGSL,reject an offer;reject a proposal;feel rejected,/rɪˈdʒekt/,B1,1701,NGSL
 relevant,adj,相关的；切题的,closely connected,Only relevant evidence should be included.,academic/writing/curated/NGSL,relevant to;highly relevant;relevant information,/ˈreləvənt/,B1,1502,NGSL
 reliable,adj,可靠的；可信赖的,able to be trusted,Reliable sources are important in research.,academic/research/curated/NGSL,reliable source;reliable friend;highly reliable,/rɪˈlaɪəbl/,B2,2510,NGSL
-reluctant,adj,不情愿的；勉强的,unwilling,Some residents were reluctant to move.,general/curated,,,,,
+reluctant,adj,不情愿的；勉强的,unwilling,Some residents were reluctant to move.,general/curated,,"/ɹiˈɫəktənt/, /ɹɪˈɫəktənt/",,,
 remote,adj,偏远的；遥远的,far away,Remote villages often rely on local resources.,geography/society/curated/NGSL,remote village;remote control;remote chance,/rɪˈməʊt/,B2,2495,NGSL
 require,verb,需要；要求,to need or demand,The course requires a final research paper.,academic/education/curated/NGSL,require to;require that;as required,/rɪˈkwaɪə(r)/,A1,402,NGSL
-reside,verb,居住；存在,to live or be located,Many species reside in coastal wetlands.,biology/geography/curated,,,,,
+reside,verb,居住；存在,to live or be located,Many species reside in coastal wetlands.,biology/geography/curated,,"/ɹiˈzaɪd/, /ɹɪˈzaɪd/",,,
 resolve,verb,解决；决定,to solve or decide,The two sides resolved the conflict through negotiation.,society/general/curated/NGSL,resolve a conflict;resolve to;resolve the issue,/rɪˈzɒlv/,B1,1775,NGSL
 resource,n,资源,something useful or valuable,Fresh water is a critical resource.,environment/economics/curated/NGSL,natural resources;online resource;limited resources,/rɪˈsɔːs/; /rɪˈzɔːs/,A2,903,NGSL
 restore,verb,恢复；修复,to bring back to a former state,The city restored the old theater.,history/society/curated/NGSL,restore confidence;restore a building;restore to,/rɪˈstɔː(r)/,B1,2098,NGSL
 restrict,verb,限制；约束,to limit,The park restricts access during nesting season.,environment/law/curated/NGSL,restrict access;restrict to;restrict growth,/rɪˈstrɪkt/,B1,2044,NGSL
 retain,verb,保留；保持,to keep,Wetlands retain water after heavy rain.,environment/science/curated/NGSL,retain control;retain information;retain staff,/rɪˈteɪn/,B1,1957,NGSL
 reveal,verb,揭示；显示,to make known,The excavation revealed ancient tools.,history/archaeology/curated/NGSL,reveal a secret;reveal that;reveal the truth,/rɪˈviːl/,A2,1122,NGSL
-rigid,adj,僵硬的；严格的,stiff or inflexible,Rigid rules can limit creativity.,general/curated,,,,,
-scenario,n,情景；设想,a possible situation,The report describes several climate scenarios.,academic/environment/curated,,,,,
+rigid,adj,僵硬的；严格的,stiff or inflexible,Rigid rules can limit creativity.,general/curated,,"/ˈɹɪdʒəd/, /ˈɹɪdʒɪd/",,,
+scenario,n,情景；设想,a possible situation,The report describes several climate scenarios.,academic/environment/curated,,/sɪˈnɛɹioʊ/,,,
 scope,n,范围；规模,the range of something,The scope of the study was limited to urban schools.,academic/research/curated/NGSL,scope of;within the scope;beyond the scope,/skəʊp/,B2,2556,NGSL
 sector,n,部门；领域,a part of an economy or activity,The technology sector grew rapidly.,economics/society/curated/NGSL,public sector;private sector;business sector,/ˈsektə(r)/,A2,1149,NGSL
 sequence,n,顺序；序列,an ordered series,The DNA sequence was compared across species.,biology/science/curated/NGSL,in sequence;DNA sequence;sequence of events,/ˈsiːkwəns/,B1,1958,NGSL
 significant,adj,重要的；显著的,important or large enough to matter,The experiment produced significant results.,academic/research/curated/NGSL,significant change;significant difference;highly significant,/sɪɡˈnɪfɪkənt/,A2,720,NGSL
-simulate,verb,模拟；仿真,to imitate conditions or processes,Computer models simulate weather patterns.,technology/science/curated,,,,,
-sole,adj,唯一的；单独的,only,The sole purpose of the device is to measure humidity.,general/curated,,,,,
+simulate,verb,模拟；仿真,to imitate conditions or processes,Computer models simulate weather patterns.,technology/science/curated,,/ˈsɪmjəˌɫeɪt/,,,
+sole,adj,唯一的；单独的,only,The sole purpose of the device is to measure humidity.,general/curated,,/ˈsoʊɫ/,,,
 source,n,来源；源头,where something comes from,The river's source is in the mountains.,geography/academic/curated/NGSL,source of;reliable source;open source,/sɔːs/,A2,623,NGSL
 specific,adj,具体的；特定的,clearly defined,The assignment asks for specific examples.,academic/writing/curated/NGSL,specific example;be specific;specific purpose,/spəˈsɪfɪk/,A2,791,NGSL
 stable,adj,稳定的；稳固的,not likely to change or fall,Stable temperatures improve experimental accuracy.,science/general/curated/NGSL,stable job;stable economy;emotionally stable,/ˈsteɪbl/,B1,1795,NGSL
@@ -231,28 +231,28 @@ substitute,verb/n,替代；替代品,to replace; a replacement,Natural gas can s
 sufficient,adj,足够的,enough,The sample size was sufficient for the analysis.,academic/research/curated/NGSL,sufficient evidence;sufficient time;sufficient for,/səˈfɪʃnt/,B1,1930,NGSL
 sum,verb/n,总结；总和,to add up; a total,The final paragraph sums up the author's argument.,academic/writing/curated/NGSL,sum of;sum up;large sum,/sʌm/,A2,1373,NGSL
 sustain,verb,维持；支撑,to keep going,Healthy soil can sustain crop growth.,environment/agriculture/curated/NGSL,sustain growth;sustain damage;sustain life,/səˈsteɪn/,B1,2271,NGSL
-symbolic,adj,象征性的,representing an idea,The ceremony had symbolic importance.,culture/general/curated,,,,,
+symbolic,adj,象征性的,representing an idea,The ceremony had symbolic importance.,culture/general/curated,,/sɪmˈbɑɫɪk/,,,
 temporary,adj,临时的；暂时的,lasting for a short time,Temporary shelters were built after the storm.,society/general/curated/NGSL,temporary job;temporary measure;temporary shelter,/ˈtemprəri/,B1,1818,NGSL
 theory,n,理论；学说,a well-supported explanation or system of ideas,The theory explains how continents move.,academic/science/curated/NGSL,in theory;scientific theory;theory of,/ˈθɪəri/,A2,875,NGSL
 trace,verb/n,追踪；痕迹,to follow or find; a small amount,Scientists trace the movement of pollutants in rivers.,science/environment/curated/NGSL,leave a trace;trace of;trace the call,/treɪs/,B1,2045,NGSL
 transform,verb,转变；改变,to change completely,Industrialization transformed urban life.,history/society/curated/NGSL,transform into;transform life;completely transform,/trænsˈfɔːm/,B1,2172,NGSL
-transmit,verb,传播；传送,to send or pass along,Satellites transmit signals to Earth.,technology/science/curated,,,,,
+transmit,verb,传播；传送,to send or pass along,Satellites transmit signals to Earth.,technology/science/curated,,/tɹænzˈmɪt/,,,
 trend,n,趋势；倾向,a general direction of change,The graph shows an upward trend in energy use.,statistics/general/curated/NGSL,fashion trend;upward trend;trend towards,/trend/,A2,1279,NGSL
 undergo,verb,经历；经受,to experience a process or change,The material undergoes expansion when heated.,science/general/curated/NGSL,undergo surgery;undergo change;undergo training,/ˌʌndəˈɡəʊ/,B2,2554,NGSL
 underlie,verb,构成...基础；位于...之下,to be the basis of,Several assumptions underlie the argument.,academic/writing/curated/NGSL,underlie the problem;underlying cause;factors that underlie,/ˌʌndəˈlaɪ/,B1,2128,NGSL
 uniform,adj,一致的；统一的,the same throughout,The samples were kept at a uniform temperature.,science/research/curated/NGSL,school uniform;wear a uniform;uniform size,/ˈjuːnɪfɔːm/,B1,2053,NGSL
 unique,adj,独特的；唯一的,one of a kind,Each ecosystem has unique characteristics.,general/biology/curated/NGSL,unique opportunity;unique style;unique to,/juˈniːk/,B1,1592,NGSL
-utilize,verb,利用；使用,to use,The machine utilizes solar energy.,academic/technology/curated,,,,,
-valid,adj,有效的；合理的,well founded or legally acceptable,A valid conclusion must be supported by evidence.,academic/writing/curated,,,,,
+utilize,verb,利用；使用,to use,The machine utilizes solar energy.,academic/technology/curated,,/ˈjutəˌɫaɪz/,,,
+valid,adj,有效的；合理的,well founded or legally acceptable,A valid conclusion must be supported by evidence.,academic/writing/curated,,/ˈvæɫɪd/,,,
 vary,verb,变化；不同,to be different or change,Plant height can vary with soil quality.,science/general/curated/NGSL,vary from;vary widely;prices vary,/ˈveəri/,A2,1357,NGSL
-verify,verb,核实；验证,to check or prove true,The results were verified by an independent laboratory.,academic/research/curated,,,,,
+verify,verb,核实；验证,to check or prove true,The results were verified by an independent laboratory.,academic/research/curated,,/ˈvɛɹəˌfaɪ/,,,
 via,prep,通过；经由,by way of,Data were collected via online surveys.,academic/general/curated/NGSL,via email;travel via;via the internet,/ˈvaɪə/,B1,1732,NGSL
-viable,adj,可行的；能存活的,able to work or survive,Wind power is a viable option in coastal areas.,environment/technology/curated,,,,,
-virtual,adj,虚拟的；实质上的,existing digitally or in effect,Virtual simulations help students understand complex processes.,technology/education/curated,,,,,
+viable,adj,可行的；能存活的,able to work or survive,Wind power is a viable option in coastal areas.,environment/technology/curated,,/ˈvaɪəbəɫ/,,,
+virtual,adj,虚拟的；实质上的,existing digitally or in effect,Virtual simulations help students understand complex processes.,technology/education/curated,,/ˈvɝtʃuəɫ/,,,
 visible,adj,可见的；明显的,able to be seen,The comet was visible without a telescope.,science/general/curated/NGSL,clearly visible;visible to;become visible,/ˈvɪzəbl/,B2,2417,NGSL
 volume,n,体积；卷；音量,the amount of space; a book; loudness,The volume of water increased after the storm.,science/general/curated/NGSL,turn up the volume;volume of;large volume,/ˈvɒljuːm/,A2,1362,NGSL
 whereas,conj,然而；鉴于,while in contrast,"The first method is fast, whereas the second is more accurate.",academic/writing/curated/NGSL,whereas in fact;whereas others;and whereas,/ˌweərˈæz/,A2,1370,NGSL
-widespread,adj,广泛的；普遍的,found over a large area,The use of mobile devices is widespread.,society/technology/curated,,,,,
+widespread,adj,广泛的；普遍的,found over a large area,The use of mobile devices is widespread.,society/technology/curated,,/ˌwaɪdˈspɹɛd/,,,
 the,det.; art.,这；那（定冠词）,Common phrases: the same;the first;the more,The book on the table is mine.,core/NGSL,the same;the first;the more,/ðə/,A1,1,NGSL
 be,verb,是；在；成为,Synonyms: exist;remain,She wants to be a doctor one day.,core/NGSL,be careful;be honest;there be,/biː/,A1,2,NGSL
 and,conj.,和；并且,Synonyms: plus;also,Tom and Lily walked home together.,core/NGSL,and so on;bread and butter;and then,/ænd/,A1,3,NGSL

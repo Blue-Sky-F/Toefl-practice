@@ -1,0 +1,52 @@
+<view class="page">
+  <view class="brand">WORDWELL · TOEFL</view>
+  <view class="title">每天记一点，积累看得见</view>
+  <view class="subtitle">覆盖 {{total}} 个 TOEFL 核心词汇 · 学习记录保存在本机</view>
+  <view class="stats">
+    <view class="stat"><text class="stat-label">已掌握</text><text class="stat-value">{{knownCount}} 词</text></view>
+    <view class="stat"><text class="stat-label">待复习</text><text class="stat-value">{{unknownCount}} 词</text></view>
+    <view class="stat"><text class="stat-label">今日学习</text><text class="stat-value">{{todayCount}} 词</text></view>
+  </view>
+  <view class="tabs">
+    <view class="tab {{view==='study'?'active':''}}" data-view="study" bindtap="switchView">背单词</view>
+    <view class="tab {{view==='library'?'active':''}}" data-view="library" bindtap="switchView">词库</view>
+  </view>
+  <block wx:if="{{view==='study'}}">
+    <view class="subtabs">
+      <view class="pill" data-mode="all" bindtap="switchMode">全部 {{total}}</view>
+      <view class="pill" data-mode="new" bindtap="switchMode">新词 {{newCount}}</view>
+      <view class="pill" data-mode="review" bindtap="switchMode">待复习 {{unknownCount}}</view>
+    </view>
+    <view class="card" bindtap="toggleAnswer">
+      <view class="meta">{{modeLabel}} · {{position}} / {{queueCount}}</view>
+      <view class="word">{{current.word}}</view>
+      <view class="meta">{{current.pos}}{{current.ipa ? ' · '+current.ipa : ''}}</view>
+      <view class="hint">{{revealed ? '词义与例句' : '点击卡片查看释义'}}</view>
+      <view wx:if="{{revealed}}" class="answer" catchtap="stopTap">
+        <view class="meaning">{{current.zh_meaning}}</view>
+        <view class="definition">{{current.en_meaning}}</view>
+        <view wx:if="{{current.collocation}}" class="collocation">搭配：{{current.collocation}}</view>
+        <view class="example">{{current.example}}</view>
+      </view>
+    </view>
+    <view class="buttons">
+      <button class="btn secondary" bindtap="previousWord">上一个</button>
+      <button wx:if="{{!revealed}}" class="btn secondary" bindtap="reveal">显示答案</button>
+      <button class="btn unknown" bindtap="markUnknown">不认识</button>
+      <button class="btn know" bindtap="markKnown">认识</button>
+      <button class="btn secondary" bindtap="nextWord">下一个</button>
+    </view>
+    <view class="small-note">进度会自动保存在此设备，下次打开接着学习</view>
+  </block>
+  <block wx:else>
+    <input class="search" placeholder="搜索英文或中文释义" value="{{query}}" bindinput="onSearch" />
+    <view class="small-note">显示 {{results.length}} 个匹配单词</view>
+    <scroll-view scroll-y style="height: 62vh">
+      <view wx:for="{{results}}" wx:key="word" class="row" data-word="{{item.word}}" bindtap="studyThisWord">
+        <view class="row-main"><view class="row-word">{{item.word}} <text class="meta">{{item.pos}}</text></view><view class="row-meaning">{{item.zh_meaning}}</view></view>
+        <view class="row-status">{{item.status}}</view>
+      </view>
+      <view wx:if="{{!results.length}}" class="empty">没有找到匹配的单词</view>
+    </scroll-view>
+  </block>
+</view>
